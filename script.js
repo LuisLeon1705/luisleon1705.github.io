@@ -29,18 +29,26 @@ const TEXT = {
       { tag: "Caso #009 — Equipo", title: "API & Interpolaciones", body: "API con BD para métodos de cálculo numérico e interpolaciones, junto a Eduardo Tovar, Juan D. Cordero y Nelson Guerrero.", link: "https://github.com/LuisLeon1705/DB_API_Calculo_Numerico" },
       { tag: "Caso #010 — Equipo", title: "Triatlón UJAP", body: "Aplicación web junto a Andrés Rodríguez para un evento deportivo universitario.", link: "https://github.com/LuisLeon1705/Triatlon-Ujap" },
       { tag: "Caso #011 — Pendiente", title: "Todo Dulce Page", body: "Página en preparación. Aún bajo vigilancia.", link: "https://github.com/LuisLeon1705/Todo_Dulce_Page", img: "assets/Todo_Dulce_Page.png" },
-      { tag: "Caso #012 — Nuevo", title: "3D-Memory (CTHG)", body: "Motor de memoria persistente para agentes de código en Rust puro (0 dependencias): hipergrafo causal-temporal (.cthg) con recuperación por ruta (X), tiempo monótono (Y) y confianza bayesiana χ (Z).", link: "https://github.com/LuisLeon1705/3D_Memory" },
-      { tag: "Caso #013 — Nuevo", title: "3D-Memory Visualizer (memviz)", body: "Aplicación nativa de escritorio en Rust (tao/wry + protocolo memviz://) que renderiza memorias .cthg como una constelación 3D interactiva en vivo.", link: "https://github.com/LuisLeon1705/3D-Memory-Visualizer" },
+      { tag: "Caso #012", title: "3D-Memory (CTHG)", body: "Motor de memoria persistente para agentes de código en Rust puro (0 dependencias): hipergrafo causal-temporal (.cthg) con recuperación por ruta (X), tiempo monótono (Y) y confianza bayesiana χ (Z).", link: "https://github.com/LuisLeon1705/3D_Memory" },
+      { tag: "Caso #013", title: "3D-Memory Visualizer (memviz)", body: "Aplicación nativa de escritorio en Rust (tao/wry + protocolo memviz://) que renderiza memorias .cthg de proyectos y memoria global como una constelación 3D interactiva en vivo.", link: "https://github.com/LuisLeon1705/3D-Memory-Visualizer" },
       { tag: "Caso #014", title: "Gestor de Tareas Rust", body: "Gestor CLI concurrente en Rust enfocado en alta eficiencia, seguridad de memoria y procesamiento ágil de tareas.", link: "https://github.com/LuisLeon1705/Gestor-de-Tareas-Rust" },
       { tag: "Caso #015", title: "GoLang TaskMaster", body: "Despachador multihilo y planificador de tareas concurrentes desarrollado en Go.", link: "https://github.com/LuisLeon1705/GoLang-TaskMaster" },
-      { tag: "Caso #016", title: "Git Simulator (Python)", body: "Emulador e inspector de bajo nivel de estructuras internas de Git (árboles, blobs y grafos de commits).", link: "https://github.com/LuisLeon1705/Git_Simulator_Python" }
+      { tag: "Caso #016", title: "Git Simulator (Python)", body: "Emulador e inspector de bajo nivel de estructuras internas de Git (árboles, blobs y grafos de commits).", link: "https://github.com/LuisLeon1705/Git_Simulator_Python" },
+      { tag: "Caso #017", title: "Engram (Cognitive Graph)", body: "Motor offline de memoria cognitiva bitemporal en Rust + Tauri v2 + React 19: HippoRAG PPR (p50 0.26 ms en 1K nodos, 36 ms en 100K), cápsulas de eventos, .mem v2 zero-copy (rkyv), 8 GB VRAM compartida (llama.cpp + stable-diffusion.cpp) y constelación WebGL 2D/3D.", link: "https://github.com/LuisLeon1705/Chatbot-Engine-With-Cognitive-Graph" },
+      { tag: "Caso #018", title: "Global 3D Memory (cgm)", body: "CLI y hooks de memoria persistente entre proyectos en Rust sobre cthg-core para Claude Code y Antigravity: herencia espacial X, tiempo Y y certeza bayesiana χ, lectura sin llamadas LLM y aislamiento por agente.", link: "https://github.com/LuisLeon1705/Global-3D-Memory" },
+      { tag: "Caso #019", title: "Sector-LM", body: "Investigación en Rust + PyTorch sobre modelos de código Python por sectores bajo demanda en una RTX 3070: n-gramas estructurados + Viterbi vs. LoRA por dominio (Parallax-E), Switch MoE y densos (Parallax-15M, 1.718 PPC). Licencia MIT.", link: "https://github.com/LuisLeon1705/sector-lm" },
+      { tag: "Caso #020", title: "Project Kal'tsit", body: "Compañera de escritorio con IA local autónoma (Rust + Tauri): visión de pantalla (WDA_EXCLUDEFROMCAPTURE), overlay Spine 2D / VRM 3D, voz neural local (sherpa-onnx), memoria CTHG (.cthm), homeostasis de 5 hormonas + compuerta moral, puente Minecraft y sync LAN cifrada (X25519 + ChaCha20-Poly1305).", link: "https://github.com/LuisLeon1705/Project-Kaltsit" },
+      { tag: "Caso #021", title: "Project Logos", body: "Motor experimental en Rust 2024 + CUDA que aprende texto byte a byte sin Transformers ni backpropagation: plasticidad local, campo caótico No-Drop (D=8192), memoria hiperdimensional (HDC) y tablas TinyLFU de 8.2 GiB (1.430 BPB a 235 MB, ~123 KB/s en GPU).", link: "https://github.com/LuisLeon1705/Project-Logos" },
+      { tag: "Caso #022", title: "Switch & Rack Manager 3D", body: "App web zero-build en Three.js WebGL + SVG para salas de servidores 3D/2D: racks a escala real (12U–48U), constructor modular de switches (RJ45, PoE+, SFP/SFP+ 10G), cableado multipunto congelable, mapa lógico SVG y exportación JSON/PDF. Licencia MIT.", link: "https://github.com/LuisLeon1705/Switch-Manager" },
+      { tag: "Caso #023 — Nuevo", title: "Project RayCull", body: "Motor de inferencia LLM de contexto largo (1M–2M tokens) en Rust + CUDA (sm_86) + AVX2 para RTX 3070 (8 GB VRAM): atención dispersa int4 (dp4a + sectores bbox), KV caché de 2 niveles (VRAM int8 + RAM pinned tesela v4 a 122 B/tok), Tensor Core prefill, weight streaming con CUDA Graphs y puente OpenAI/Ollama.", link: "https://github.com/LuisLeon1705/Project-RayCull" },
+      { tag: "Caso #024 — Nuevo", title: "Project Logos-Cortex", body: "Evolución de Project-Logos en Rust 2024 + CUDA sin Transformers ni tokenizadores: combina tablas CPU TinyLFU (11.2 GiB) con una corteza latente GRU en GPU de 26.8M parámetros (CRT3, costo lineal O(N), kernels CUDA f16), logrando 1.081 BPB y 78.4% Argmax.", link: "https://github.com/LuisLeon1705/Project-Logos-Cortex" }
     ],
     specialties: [
-      { title: "IA & Sistemas Agénticos", body: "3D-Memory (CTHG), llama.cpp, Ollama, PyTorch, CUDA — asistentes agénticos locales, memoria causal y visión multimodal." },
-      { title: "Desarrollo Web & Gráficos", body: "WebGPU (wgpu/WGSL), Three.js, Canvas 3D, React 19, Next.js — interfaces interactivas y motores 3D." },
-      { title: "Rust & Sistemas", body: "Motores cero dependencias, formatos binarios CRC32, Axum, Tokio, WebView2 (tao/wry) y concurrencia." },
-      { title: "Backend & Infraestructura", body: "Node.js, Go, PHP (Laravel), Docker — arquitecturas políglotas dockerizadas." },
-      { title: "Persistencia", body: "PostgreSQL, Supabase, MySQL — modelos de datos complejos y sincronización en tiempo real." }
+      { title: "IA & Sistemas Agénticos", body: "RayCull (1M+ tokens), Logos-Cortex (byte-level no-Transformer), Kal'tsit, Engram (HippoRAG PPR), CTHG / Global-3D-Memory, llama.cpp, sherpa-onnx, stable-diffusion.cpp y PyTorch (LoRA/MoE)." },
+      { title: "Gráficos, Web & GPU Compute", body: "CUDA (sm_86, dp4a, mma.sync, CUDA Graphs), WebGPU (wgpu/WGSL), Three.js WebGL (Switch-Manager 3D), Canvas 3D, Spine 2D / VRM, React 19 y Next.js." },
+      { title: "Rust & Sistemas", body: "Rust 2024, motores cero dependencias, AVX2/SIMD, Tauri v2, WebView2 (tao/wry), formatos binarios zero-copy (rkyv, .cthg/.cthm, CRC32), Axum y Tokio." },
+      { title: "Backend & Infraestructura", body: "Node.js, Go, PHP (Laravel), Docker, puentes HTTP OpenAI/Ollama y sincronización LAN cifrada (X25519 + ChaCha20-Poly1305)." },
+      { title: "Persistencia", body: "PostgreSQL, Supabase, MySQL, grafos cognitivos bitemporales (petgraph/rkyv) y memorias binarias atómicas con verificación CRC32." }
     ],
     closingText: "Me siento aquí cuando el código no cierra. La lluvia en la ventana, el expediente sobre el corcho, y esa sensación de que todavía falta una pieza.\n\nNo busco resolver el caso más fácil. Busco resolver el que nadie más quiso tocar: simular tres mil configuraciones cuando bastaba con adivinar, montar un servidor propio cuando había uno de sobra, entender un sistema operativo por dentro solo para poder confiar en el mío.\n\nEsto no es un currículum. Es un expediente en construcción. Y como todo buen detective, sigo cada pista hasta el final — aunque tome más noches de las que debería."
   },
@@ -71,18 +79,26 @@ const TEXT = {
       { tag: "Case #009 — Team", title: "Numerical API & Interpolations", body: "DB-backed API for numerical calculus methods and interpolations, built with Eduardo Tovar, Juan D. Cordero and Nelson Guerrero.", link: "https://github.com/LuisLeon1705/DB_API_Calculo_Numerico" },
       { tag: "Case #010 — Team", title: "UJAP Triathlon", body: "Web app built with Andrés Rodríguez to manage a university sports event.", link: "https://github.com/LuisLeon1705/Triatlon-Ujap" },
       { tag: "Case #011 — Pending", title: "Todo Dulce Page", body: "Page still in preparation. Under surveillance.", link: "https://github.com/LuisLeon1705/Todo_Dulce_Page", img: "assets/Todo_Dulce_Page.png" },
-      { tag: "Case #012 — New", title: "3D-Memory (CTHG)", body: "Zero-dependency Rust persistent memory engine for coding agents: causal-temporal hypergraph (.cthg) with spatial path inheritance (X), monotonic time (Y), and Bayesian confidence χ (Z).", link: "https://github.com/LuisLeon1705/3D_Memory" },
-      { tag: "Case #013 — New", title: "3D-Memory Visualizer (memviz)", body: "Native Rust desktop explorer (tao/wry + custom memviz:// protocol) rendering .cthg project memories as an interactive 3D constellation in real time.", link: "https://github.com/LuisLeon1705/3D-Memory-Visualizer" },
+      { tag: "Case #012", title: "3D-Memory (CTHG)", body: "Zero-dependency Rust persistent memory engine for coding agents: causal-temporal hypergraph (.cthg) with spatial path inheritance (X), monotonic time (Y), and Bayesian confidence χ (Z).", link: "https://github.com/LuisLeon1705/3D_Memory" },
+      { tag: "Case #013", title: "3D-Memory Visualizer (memviz)", body: "Native Rust desktop explorer (tao/wry + custom memviz:// protocol) rendering .cthg project and global AI memories as an interactive 3D constellation in real time.", link: "https://github.com/LuisLeon1705/3D-Memory-Visualizer" },
       { tag: "Case #014", title: "Rust Task Manager", body: "Concurrent CLI task manager built in Rust prioritizing zero overhead, memory safety, and high-throughput job tracking.", link: "https://github.com/LuisLeon1705/Gestor-de-Tareas-Rust" },
       { tag: "Case #015", title: "GoLang TaskMaster", body: "Multithreaded concurrent task processor and scheduler engine engineered in Go.", link: "https://github.com/LuisLeon1705/GoLang-TaskMaster" },
-      { tag: "Case #016", title: "Git Simulator (Python)", body: "Low-level emulator and inspector of Git internals (blobs, tree objects, and commit DAGs).", link: "https://github.com/LuisLeon1705/Git_Simulator_Python" }
+      { tag: "Case #016", title: "Git Simulator (Python)", body: "Low-level emulator and inspector of Git internals (blobs, tree objects, and commit DAGs).", link: "https://github.com/LuisLeon1705/Git_Simulator_Python" },
+      { tag: "Case #017", title: "Engram (Cognitive Graph)", body: "Offline bi-temporal cognitive memory engine in Rust + Tauri v2 + React 19: HippoRAG PPR recall (0.26 ms p50 at 1K nodes, 36 ms at 100K), event capsules, zero-copy rkyv (.mem v2), dynamic 8 GB VRAM sharing (llama.cpp + stable-diffusion.cpp), and 2D/3D WebGL constellations.", link: "https://github.com/LuisLeon1705/Chatbot-Engine-With-Cognitive-Graph" },
+      { tag: "Case #018", title: "Global 3D Memory (cgm)", body: "Cross-project persistent memory CLI and hook system in pure Rust built on cthg-core for Claude Code & Antigravity: hierarchical X scoping, monotonic time Y, Bayesian certainty χ, zero-LLM-cost reads, and per-agent isolation.", link: "https://github.com/LuisLeon1705/Global-3D-Memory" },
+      { tag: "Case #019", title: "Sector-LM", body: "Rust + PyTorch research on on-demand sector-partitioned Python code language models on a single RTX 3070: structured Kneser-Ney n-grams + Viterbi vs. domain LoRA (Parallax-E), Switch MoE, and dense Transformers (Parallax-15M, 1.718 PPC). MIT licensed.", link: "https://github.com/LuisLeon1705/sector-lm" },
+      { tag: "Case #020", title: "Project Kal'tsit", body: "Autonomous local AI desktop companion (Rust + Tauri): differential screen vision (WDA_EXCLUDEFROMCAPTURE), Spine 2D / 3D VRM overlay, local neural TTS (sherpa-onnx), 10-file CTHG memory (.cthm), 5-hormone homeostasis + moral gate, Minecraft Fabric bridge, and X25519 + ChaCha20-Poly1305 LAN sync.", link: "https://github.com/LuisLeon1705/Project-Kaltsit" },
+      { tag: "Case #021", title: "Project Logos", body: "Experimental Rust 2024 + CUDA byte-level language engine without Transformers or backpropagation: local plasticity, No-Drop chaotic field (D=8192), hyperdimensional memory (HDC), and 8.2 GiB TinyLFU tables (1.430 BPB at 235 MB, ~123 KB/s on GPU).", link: "https://github.com/LuisLeon1705/Project-Logos" },
+      { tag: "Case #022", title: "Switch & Rack Manager 3D", body: "Zero-build Three.js WebGL + SVG web app for 3D/2D server rooms: true-scale racks (12U–48U), modular switch builder (RJ45, PoE+, SFP/SFP+ 10G), multi-waypoint freezable cabling, dynamic SVG logical topology, and JSON/PDF export. MIT licensed.", link: "https://github.com/LuisLeon1705/Switch-Manager" },
+      { tag: "Case #023 — New", title: "Project RayCull", body: "Long-context LLM inference engine (1M–2M tokens) in Rust + CUDA (sm_86) + AVX2 for an RTX 3070 (8 GB VRAM): int4 token-indexed sparse attention (dp4a + bbox sectors), two-tier KV cache (VRAM int8 + pinned RAM tesela v4 at 122 B/tok), Tensor Core prefill, CUDA Graph weight streaming, and OpenAI/Ollama bridge.", link: "https://github.com/LuisLeon1705/Project-RayCull" },
+      { tag: "Case #024 — New", title: "Project Logos-Cortex", body: "Successor to Project-Logos in Rust 2024 + CUDA without Transformers or tokenizers: pairs 11.2 GiB CPU TinyLFU context tables with a 26.8M-parameter 4-layer GPU GRU latent cortex (CRT3, linear O(N) cost, f16 CUDA kernels), achieving 1.081 BPB and 78.4% Argmax.", link: "https://github.com/LuisLeon1705/Project-Logos-Cortex" }
     ],
     specialties: [
-      { title: "AI & Agentic Systems", body: "3D-Memory (CTHG), llama.cpp, Ollama, PyTorch, CUDA — local agentic assistants, causal memory, and multimodal vision." },
-      { title: "Web & Graphics", body: "WebGPU (wgpu/WGSL), Three.js, Canvas 3D, React 19, Next.js — interactive interfaces and 3D engines." },
-      { title: "Rust & Systems", body: "Zero-dependency engines, atomic CRC32 binary formats, Axum, Tokio, WebView2 (tao/wry), and concurrency." },
-      { title: "Backend & Infrastructure", body: "Node.js, Go, PHP (Laravel), Docker — dockerized polyglot architectures." },
-      { title: "Persistence", body: "PostgreSQL, Supabase, MySQL — complex data models and real-time sync." }
+      { title: "AI & Agentic Systems", body: "RayCull (1M+ tokens), Logos-Cortex (non-Transformer byte-level), Kal'tsit, Engram (HippoRAG PPR), CTHG / Global-3D-Memory, llama.cpp, sherpa-onnx, stable-diffusion.cpp, and PyTorch (LoRA/MoE)." },
+      { title: "Graphics, Web & GPU Compute", body: "CUDA (sm_86, dp4a, mma.sync, CUDA Graphs), WebGPU (wgpu/WGSL), Three.js WebGL (Switch-Manager 3D), Canvas 3D, Spine 2D / VRM, React 19, and Next.js." },
+      { title: "Rust & Systems", body: "Rust 2024, zero-dependency engines, AVX2/SIMD, Tauri v2, WebView2 (tao/wry), zero-copy atomic binary formats (rkyv, .cthg/.cthm, CRC32), Axum, and Tokio." },
+      { title: "Backend & Infrastructure", body: "Node.js, Go, PHP (Laravel), Docker, OpenAI/Ollama HTTP bridges, and encrypted LAN sync (X25519 + ChaCha20-Poly1305)." },
+      { title: "Persistence", body: "PostgreSQL, Supabase, MySQL, bi-temporal cognitive graphs (petgraph/rkyv), and CRC32-verified atomic binary memory stores." }
     ],
     closingText: "I sit here when the code won't close. Rain on the window, the file spread on the corkboard, and that feeling that a piece is still missing.\n\nI don't go looking for the easiest case. I go looking for the one nobody else wanted to touch: simulating three thousand configurations when a guess would've done, running my own server when a free one was right there, learning how an operating system works underneath just so I could trust mine.\n\nThis isn't a résumé. It's a file still being built. And like any good detective, I follow every lead to the end — even if it takes more nights than it should."
   }
@@ -99,12 +115,12 @@ const board = document.getElementById('board');
 const hubPin = document.getElementById('hubPin');
 const cardsLayer = document.getElementById('cardsLayer');
 const stringsSvg = document.getElementById('strings');
-const FLAT_BREAKPOINT = 820;
+const FLAT_BREAKPOINT = 960;
 
 function renderCards() {
   const cases = t().cases;
   cardsLayer.innerHTML = cases.map((c, i) => `
-    <div class="card" data-index="${i}" style="--rot:${(i % 2 ? -1 : 1) * (3 + (i % 3) * 2)}deg">
+    <div class="card" data-index="${i}" style="--rot:${(i % 2 ? -1 : 1) * (2.5 + (i % 3) * 1.5)}deg">
       <span class="pin-dot"></span>
       ${c.img ? `<img src="${c.img}" alt="">` : ''}
       <span class="tag">${c.tag}</span>
@@ -126,19 +142,48 @@ function layoutBoard() {
 
   const rect = board.getBoundingClientRect();
   const cx = rect.width / 2, cy = rect.height / 2;
-  const rx = rect.width * 0.37, ry = rect.height * 0.36;
-  const cards = cardsLayer.querySelectorAll('.card');
+  const cards = Array.from(cardsLayer.querySelectorAll('.card'));
   const n = cards.length;
+  const cardHalfW = (cards[0]?.offsetWidth || 156) / 2;
+  const outerRx = Math.min(rect.width * 0.415, cx - cardHalfW - 14);
+  const outerRy = Math.min(rect.height * 0.415, cy - 98);
   let lines = '';
-  cards.forEach((el, i) => {
-    const a = (i / n) * Math.PI * 2 - Math.PI / 2;
-    const r = i % 2 === 0 ? 1 : 0.8;
-    const x = cx + Math.cos(a) * rx * r;
-    const y = cy + Math.sin(a) * ry * r;
-    el.style.left = x + 'px';
-    el.style.top = y + 'px';
-    lines += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"></line>`;
-  });
+
+  if (n > 16) {
+    // Two concentric rings: outer ring holds earlier cases (including image cards),
+    // inner ring spotlights the most recent cases closest to the central subject.
+    const innerCount = Math.max(8, Math.round(n * 0.36));
+    const outerCount = n - innerCount;
+    const innerRx = outerRx * 0.56;
+    const innerRy = outerRy * 0.54;
+
+    cards.forEach((el, i) => {
+      let x, y;
+      if (i < outerCount) {
+        const a = (i / outerCount) * Math.PI * 2 - Math.PI / 2 + Math.PI / outerCount;
+        x = cx + Math.cos(a) * outerRx;
+        y = cy + Math.sin(a) * outerRy;
+      } else {
+        const idx = i - outerCount;
+        const a = (idx / innerCount) * Math.PI * 2 - Math.PI / 2;
+        x = cx + Math.cos(a) * innerRx;
+        y = cy + Math.sin(a) * innerRy;
+      }
+      el.style.left = x + 'px';
+      el.style.top = y + 'px';
+      lines += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"></line>`;
+    });
+  } else {
+    cards.forEach((el, i) => {
+      const a = (i / n) * Math.PI * 2 - Math.PI / 2;
+      const r = i % 2 === 0 ? 1 : 0.8;
+      const x = cx + Math.cos(a) * outerRx * r;
+      const y = cy + Math.sin(a) * outerRy * r;
+      el.style.left = x + 'px';
+      el.style.top = y + 'px';
+      lines += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"></line>`;
+    });
+  }
   stringsSvg.innerHTML = lines;
 }
 

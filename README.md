@@ -12,14 +12,14 @@ Construido en **HTML5, CSS3 y JavaScript puro (Vanilla JS)** sin dependencias ex
 ## Características principales
 
 - **Tablero de evidencia interactivo (`#board`)**
-  - **Escritorio ($\ge 820\text{px}$)**: distribución elíptica radial alrededor del pin central (`#hubPin`), con líneas dinámicas en SVG (`#strings`) que simulan hilos rojos de investigación recalculados al redimensionar la ventana.
-  - **Móvil ($< 820\text{px}$)**: transición automática a una cuadrícula apilada (`board.flat`) manteniendo las chinchetas y rotaciones de las tarjetas.
+  - **Escritorio ($\ge 960\text{px}$)**: distribución elíptica radial en doble anillo concéntrico alrededor del pin central (`#hubPin`), con líneas dinámicas en SVG (`#strings`) que simulan hilos rojos de investigación recalculados al redimensionar la ventana.
+  - **Móvil / Tablet ($< 960\text{px}$)**: transición automática a una cuadrícula apilada (`board.flat`) manteniendo las chinchetas y rotaciones de las tarjetas.
 - **Modal de expediente con máquina de escribir y audio procedural**
   - Al abrir cualquier tarjeta o el pin central, el expediente (`#casePopup`) escribe el texto carácter por carácter (`typeInto` cada `16ms`).
   - Efecto de sonido opcional (`#soundToggle` 🔈/🔊) sintetizado en tiempo real mediante **Web Audio API** (`AudioContext` + ráfaga de ruido blanco de `20ms` con filtro paso alto a `2000Hz`), sin archivos de audio externos.
 - **Internacionalización instantánea (`ES` / `EN`)**
   - Diccionario completo en `script.js` (`TEXT.es` y `TEXT.en`) con persistencia en `localStorage`.
-  - Conmuta en caliente todos los textos de interfaz (`[data-i18n]`), los 17 casos del tablero (`cases`) y las 5 carpetas de especialidades (`specialties`).
+  - Conmuta en caliente todos los textos de interfaz (`[data-i18n]`), los 25 casos del tablero (`cases`) y las 5 carpetas de especialidades (`specialties`).
 - **Estética analógica noir**
   - Superposiciones fijas de grano fotográfico (`.grain`) y viñeteado (`.vignette`), retrato tipo Polaroid con cinta adhesiva, tipografías monoespaciadas (`Special Elite` y `Courier Prime`) y carpetas desplegables de especialidades.
 
@@ -52,7 +52,7 @@ Toda la información de los expedientes vive en el objeto `TEXT` dentro de [`scr
 1. **Añadir un caso nuevo**: agrega una entrada tanto en `TEXT.es.cases` como en `TEXT.en.cases` con el formato:
    ```js
    {
-     tag: "Caso #012",
+     tag: "Caso #025",
      title: "Nombre del Proyecto",
      body: "Descripción concisa de la arquitectura y tecnologías.",
      link: "https://github.com/LuisLeon1705/Repositorio",

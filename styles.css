@@ -113,7 +113,7 @@ main{max-width:1180px; margin:0 auto; padding:0 20px 60px;}
 .board{
   position:relative;
   margin-top:20px;
-  min-height:900px;
+  min-height:1180px;
   border-radius:6px;
   background:
     radial-gradient(rgba(0,0,0,0.18) 1px, transparent 1.4px) 0 0/7px 7px,
@@ -141,31 +141,34 @@ main{max-width:1180px; margin:0 auto; padding:0 20px 60px;}
 
 .cards{position:absolute; inset:0;}
 .card{
-  position:absolute; width:168px;
+  position:absolute; width:156px;
   background:var(--paper); color:var(--ink);
   border:1px solid rgba(0,0,0,0.3);
   box-shadow:0 8px 16px rgba(0,0,0,0.45);
-  padding:10px 10px 12px;
+  padding:9px 9px 11px;
   cursor:pointer; z-index:2;
   transform:translate(-50%,-50%) rotate(var(--rot,0deg));
-  transition:transform .15s ease, box-shadow .15s ease;
+  transition:transform .18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .18s ease;
 }
 .card:nth-child(3n){background:var(--paper-dark);}
-.card:hover{transform:translate(-50%,-50%) rotate(0deg) scale(1.06); box-shadow:0 14px 24px rgba(0,0,0,0.6); z-index:6;}
+.card:hover{transform:translate(-50%,-50%) rotate(0deg) scale(1.07); box-shadow:0 14px 24px rgba(0,0,0,0.6); z-index:6;}
 .card .pin-dot{
   position:absolute; top:-6px; left:50%; transform:translateX(-50%);
   width:11px; height:11px; border-radius:50%; background:var(--red-bright);
   box-shadow:0 2px 3px rgba(0,0,0,0.5);
 }
-.card img{width:100%; height:78px; object-fit:cover; margin-bottom:6px; border:1px solid rgba(0,0,0,0.25);}
-.card .tag{display:block; color:var(--red); font-size:9px; letter-spacing:0.5px; text-transform:uppercase; margin-bottom:3px;}
-.card .title{font-weight:bold; font-size:12.5px; line-height:1.25; margin-bottom:4px;}
-.card .snippet{font-size:10.5px; color:#3a352c; line-height:1.3; max-height:2.6em; overflow:hidden;}
+.card img{width:100%; height:72px; object-fit:cover; margin-bottom:6px; border:1px solid rgba(0,0,0,0.25);}
+.card .tag{display:block; color:var(--red); font-size:8.5px; letter-spacing:0.5px; text-transform:uppercase; margin-bottom:3px;}
+.card .title{font-weight:bold; font-size:12px; line-height:1.22; margin-bottom:4px;}
+.card .snippet{
+  font-size:10px; color:#3a352c; line-height:1.28;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+}
 
 .side-note{
-  position:absolute; right:26px; bottom:26px; width:150px; margin:0;
-  background:var(--paper); border:1px solid rgba(0,0,0,0.3); padding:8px;
-  transform:rotate(4deg); box-shadow:0 8px 16px rgba(0,0,0,0.45); z-index:3;
+  position:absolute; right:18px; bottom:18px; width:144px; margin:0;
+  background:var(--paper); border:1px solid rgba(0,0,0,0.3); padding:7px;
+  transform:rotate(3deg); box-shadow:0 8px 16px rgba(0,0,0,0.45); z-index:3;
 }
 .side-note img{width:100%; height:90px; object-fit:cover; margin-bottom:6px;}
 .side-note figcaption{color:var(--ink); font-size:10px; line-height:1.3;}
@@ -188,7 +191,7 @@ main{max-width:1180px; margin:0 auto; padding:0 20px 60px;}
 }
 
 /* ---------- specialties ---------- */
-.folders{display:flex; flex-wrap:wrap; gap:14px; margin-top:16px;}
+.folders{display:flex; flex-wrap:wrap; align-items:flex-start; gap:14px; margin-top:16px;}
 .folder{
   background:var(--paper-dark); color:var(--ink); border-radius:2px 10px 2px 2px;
   padding:14px 16px; width:220px; cursor:pointer; position:relative;
@@ -200,7 +203,7 @@ main{max-width:1180px; margin:0 auto; padding:0 20px 60px;}
 }
 .folder h3{font-size:13.5px; margin:0 0 6px; color:#3a2c14;}
 .folder p{font-size:11.5px; margin:0; color:#4a3c26; max-height:0; overflow:hidden; transition:max-height .25s ease;}
-.folder.open p{max-height:120px; margin-top:6px;}
+.folder.open p{max-height:240px; margin-top:6px;}
 
 /* ---------- closing ---------- */
 .closing{margin-top:60px; padding:30px 0; border-top:1px solid rgba(255,255,255,0.1);}
@@ -243,4 +246,10 @@ main{max-width:1180px; margin:0 auto; padding:0 20px 60px;}
   .intro-photo{width:150px;}
   .intro-photo img{width:150px; height:184px;}
   main{padding:0 14px 40px;}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .card, .folder p, .popup-backdrop, .case-popup, .contact-btn{
+    transition:opacity .15s ease !important;
+  }
 }

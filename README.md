@@ -1,7 +1,7 @@
 # EXP. 1705-LL — Portafolio Interactivo (`luisleon1705.github.io`)
 
-[![Sitio en vivo](https://img.shields.io/badge/Sitio_en_vivo-luisleon1705.github.io-a3231f?style=flat-square)](https://luisleon1705.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-LuisLeon1705-1c1a17?style=flat-square&logo=github)](https://github.com/LuisLeon1705)
+[![Sitio en vivo](./assets/badges/live.svg)](https://luisleon1705.github.io)
+[![GitHub](./assets/badges/github.svg)](https://github.com/LuisLeon1705)
 
 Portafolio personal interactivo de **Luis León** (*Ingeniería en Computación*), diseñado como un **tablero de evidencia de investigación noir** (*Case File / Tablero de Evidencia*). Cada proyecto de ingeniería se presenta como un expediente conectado con hilo rojo al sujeto central sobre un tablero de corcho.
 
